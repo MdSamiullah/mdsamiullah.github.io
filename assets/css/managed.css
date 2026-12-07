@@ -30,3 +30,5 @@ dialog:has(.style-builder){width:min(1200px,96vw)}.style-builder{display:grid;gr
 .style-preview:has(.style-view-generic){background:#fff;padding:16px}
 
 .style-layout .style-card.style-compact{padding:14px}.style-layout .style-appearance-generic.style-compact{padding:4px 0 12px}
+
+.career-timeline{border-left:3px solid var(--accent);padding-left:32px}.career-timeline li{padding:12px 0 24px;white-space:pre-line}
