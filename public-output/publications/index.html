@@ -1153,9 +1153,10 @@
   
 </section>
 
-<label for="publication-search">Search publications</label>
-<input id="publication-search" type="search" placeholder="Title, author, year or keyword" aria-controls="publication-results">
-<p id="publication-search-status" role="status"></p>
+<div class="cards-search publication-search">
+  <input id="publication-search" class="cards-search__input" type="search" placeholder="Search within this page… (title, author, year, keywords)" aria-label="Search publications" aria-controls="publication-results" autocomplete="off">
+  <div id="publication-search-status" class="cards-search__meta muted" role="status"></div>
+</div>
 <script src="/assets/js/publication-search.js" defer></script>
 
       </main>
@@ -1165,5 +1166,6 @@
       <span>© 2026 Md Samiullah </span>
       <span class="muted">Built with Jekyll + GitHub Pages</span>
     </footer>
+    
   </body>
 </html>
