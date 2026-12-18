@@ -23,7 +23,8 @@
       p: location.pathname,
       r: referrer,
       w: Math.round(window.innerWidth || screen.width || 0),
-      l: (nav.language || '').slice(0, 12)
+      l: (nav.language || '').slice(0, 12),
+      g: tag.getAttribute('data-location') || 'country'
     });
     var send = function () {
       try {
